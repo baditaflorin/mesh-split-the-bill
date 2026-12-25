@@ -43,14 +43,12 @@ body,
 }
 
 .bill-name {
-  background: rgba(0, 0, 0, 0.3);
-  color: var(--mesh-fg);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 999px;
-  padding: 0.45rem 1rem;
   width: min(260px, 90%);
+}
+
+.bill-name .mesh-name-input-field {
+  border-radius: 999px;
   text-align: center;
-  font-size: 1rem;
 }
 
 .bill-status {
@@ -62,11 +60,12 @@ body,
 
 .bill-add {
   display: grid;
-  grid-template-columns: 1fr 7rem auto;
+  grid-template-columns: minmax(0, 1fr) 6rem auto;
   gap: 0.5rem;
 }
 
 .bill-add input {
+  min-width: 0;
   background: rgba(0, 0, 0, 0.3);
   color: var(--mesh-fg);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -109,7 +108,7 @@ body,
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 8px;
-  padding: 0.7rem 0.9rem;
+  padding: 0.7rem 2.4rem 0.7rem 0.9rem;
 }
 
 .bill-item.is-mine {
